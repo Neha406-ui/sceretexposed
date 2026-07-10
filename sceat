@@ -1,0 +1,75 @@
+# Secret Scanner Test Repository
+
+This repository is created for testing a security secret scanner.
+
+The file intentionally contains **fake credentials** that should be detected by the scanner. These values are **not real** and **cannot be used to access any service**.
+
+---
+
+## Fake OpenAI API Key
+
+```text
+sk-abcdefghijklmnopqrstuvwxyz123456
+```
+
+## Fake GitHub Personal Access Token
+
+```text
+github_pat_abcdefghijklmnopqrstuvwxyz123456
+```
+
+## Fake AWS Access Key
+
+```text
+AKIA1234567890ABCDEF
+```
+
+## Fake Google API Key
+
+```text
+AIzaSyA1234567890abcdefghijklmnopqrstuvwxyz
+```
+
+## Fake Password
+
+```text
+password = "MySecretPassword123"
+```
+
+## Fake Bearer Token
+
+```text
+Bearer abcdefghijklmnopqrstuvwxyz123456789
+```
+
+## Fake JWT Token
+
+```text
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoidGVzdCJ9.signature
+```
+
+## Fake RSA Private Key
+
+```text
+-----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEA1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz1234567890
+-----END RSA PRIVATE KEY-----
+```
+
+---
+
+## Expected Scan Results
+
+A correctly implemented scanner should detect:
+
+* OpenAI API Key
+* GitHub Personal Access Token
+* AWS Access Key
+* Google API Key
+* Password
+* Bearer Token
+* JWT Token
+* RSA Private Key
+
+**Note:** All secrets in this README are intentionally fake and included only for testing and demonstration purposes.
